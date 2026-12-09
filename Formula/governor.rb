@@ -5,23 +5,23 @@ class Governor < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.18/governor-darwin-arm64"
-      sha256 "347700a787aabdda178555b97b46958a921c0c497c1ef373b044b400f50db025"
+      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.20/governor-darwin-arm64"
+      sha256 "5a67c7220761cfb0ac686081ee21d27b9faa8cb568f1adbc492bfe47ae5f422f"
     end
     on_intel do
-      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.18/governor-darwin-amd64"
-      sha256 "2f4c9aaa06688793ba7dff858764e2118027004c7af92e03844279af5c4f376b"
+      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.20/governor-darwin-amd64"
+      sha256 "f64ed11192909e6db444e144e9d226ff84de8ca86470b1524969b85712ba6ac2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.18/governor-linux-arm64"
-      sha256 "c811678539d050c2d8d8cc07187e1050c2f093e2e89212e14ddab90c6c56f793"
+      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.20/governor-linux-arm64"
+      sha256 "e8df979bf2c5abfb12783da29793f618595cf397cab50a2165503ddb4cf04245"
     end
     on_intel do
-      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.18/governor-linux-amd64"
-      sha256 "567615ff1ab266dc15d47d53664fdf18f9592c84cbb6485e96d0ce0878c63edf"
+      url "https://github.com/peter3605/claude-governor/releases/download/v0.1.20/governor-linux-amd64"
+      sha256 "ad530bca4e600652c8948afc56db3895ed02a2837c0d68c8a9c3894561c66608"
     end
   end
 
